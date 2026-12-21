@@ -1,26 +1,32 @@
-const add = function() {
-	
-};
+function add(num1, num2) {
+  return num1 + num2;
+}
 
-const subtract = function() {
-	
-};
+function subtract(num1, num2) {
+  return num1 - num2;
+}
 
-const sum = function() {
-	
-};
+function sum(arr) {
+  return arr.reduce((acc, current) => acc + current, 0);
+}
 
-const multiply = function() {
+function multiply(arr) {
+  return arr.reduce((product, current) => product * current);
+}
 
-};
+function power(num1, num2) {
+  return num1 ** num2;
+}
 
-const power = function() {
-	
-};
+function factorial (num) {
+  if(num === 1 || num === 0) {
+    return 1;
+  }
 
-const factorial = function() {
-	
-};
+  for(i = num; i > 0; i--) {
+    num *= i;
+  }
+}
 
 // Do not edit below this line
 module.exports = {
